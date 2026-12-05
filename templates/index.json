@@ -249,12 +249,14 @@
       "blocks": {
         "image_nyUi3B": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Make_gifting_personal.jpg"
           }
         },
         "product_4UDrpq": {
           "type": "product",
+          "disabled": true,
           "settings": {
             "product": "flower-bouquet-floral-musk-scented",
             "second_image": true
@@ -262,6 +264,7 @@
         },
         "collection_9WDMwh": {
           "type": "collection",
+          "disabled": true,
           "settings": {
             "collection": "corporate-gifting"
           }
@@ -277,14 +280,14 @@
       ],
       "name": "t:sections.collage.presets.name",
       "settings": {
-        "heading": "",
-        "heading_size": "h1",
+        "heading": "<strong>Hand-poured candles. Hand-painted trays. Made slowly, in small batches, with intention.</strong>",
+        "heading_size": "h2",
         "desktop_layout": "left",
         "mobile_layout": "column",
         "card_styles": "product-card-wrapper",
         "color_scheme": "scheme-a0065c7e-f5fa-4ef5-9e75-65c18af1c88f",
-        "padding_top": 60,
-        "padding_bottom": 60
+        "padding_top": 24,
+        "padding_bottom": 0
       }
     },
     "tpt_slideshow_four_c9JG84": {
@@ -361,7 +364,7 @@
         "text_wGwHRw": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Hand-poured candles. Hand-painted trays. Made slowly, in small batches, with intention.</strong></p>"
+            "text": ""
           }
         }
       },
