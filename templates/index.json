@@ -631,6 +631,14 @@
     "tpt_review_three_EBbhE8": {
       "type": "tpt-review-three",
       "blocks": {
+        "rate_item_Rd9JQj": {
+          "type": "rate_item",
+          "settings": {
+            "customer_name": "Michael",
+            "customer_description": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "customer_rating": 5
+          }
+        },
         "rate_item_jWjged": {
           "type": "rate_item",
           "settings": {
@@ -657,6 +665,7 @@
         }
       },
       "block_order": [
+        "rate_item_Rd9JQj",
         "rate_item_jWjged",
         "rate_item_wCbATD",
         "rate_item_kBw6VV"
@@ -733,7 +742,7 @@
       "type": "slideshow",
       "name": "t:sections.slideshow.presets.name",
       "settings": {
-        "layout": "full_bleed",
+        "layout": "grid",
         "slide_height": "medium",
         "slider_visual": "counter",
         "auto_rotate": false,
