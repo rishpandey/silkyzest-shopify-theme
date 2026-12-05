@@ -511,6 +511,7 @@
       "blocks": {
         "heading_HzXHik": {
           "type": "heading",
+          "disabled": true,
           "settings": {
             "heading": "Our Story",
             "heading_size": "h1"
@@ -518,6 +519,7 @@
         },
         "text_c48yb4": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "<p>Silky Zest began in a small home studio in Lucknow, where every candle is poured by hand and every trinket tray is painted one brushstroke at a time. We work in small batches, allowing every piece to develop its own character. Slight variations aren't imperfections—they're a reminder that what you're holding was made by human hands, not machines.</p>",
             "text_style": "body"
@@ -537,9 +539,10 @@
         "text_c48yb4",
         "button_khfy49"
       ],
+      "disabled": true,
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "image": "shopify://shop_images/Cupcake_cream.png",
+        "image": "shopify://shop_images/andle.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -579,7 +582,7 @@
         "slide_Rt9Vra": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/bestseller_2_8d124227-b6a1-4920-87dc-0288cbca1a5d.png",
+            "image": "shopify://shop_images/andle_2.jpg",
             "preload_image": false,
             "info_position": "left",
             "heading": "",
@@ -593,7 +596,6 @@
       "block_order": [
         "slide_Rt9Vra"
       ],
-      "disabled": true,
       "name": "Tpt - Slideshow #4",
       "settings": {
         "item_background_color": "#ede3d6",
