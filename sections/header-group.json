@@ -44,11 +44,11 @@
       "type": "header",
       "custom_css": [],
       "settings": {
-        "logo_position": "middle-left",
+        "logo_position": "middle-center",
         "menu": "header",
         "menu_type_desktop": "mega",
         "sticky_header_type": "none",
-        "show_line_separator": false,
+        "show_line_separator": true,
         "color_scheme": "scheme-1",
         "menu_color_scheme": "scheme-1",
         "enable_country_selector": false,
