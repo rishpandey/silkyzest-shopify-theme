@@ -10,7 +10,7 @@
 {
   "current": {
     "logo": "shopify://shop_images/OCT_2026_SZ_logo3.svg",
-    "logo_width": 150,
+    "logo_width": 180,
     "favicon": "shopify://shop_images/silky_zest_monogram_refined_inverse.svg",
     "type_header_font": "fraunces_n5",
     "heading_scale": 135,
@@ -213,7 +213,7 @@
     "color_schemes": {
       "scheme-1": {
         "settings": {
-          "background": "#FFEFCE",
+          "background": "#ffefce",
           "background_gradient": "",
           "text": "#242833",
           "button": "#f7dfe7",
