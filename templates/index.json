@@ -244,50 +244,27 @@
         "padding_bottom": 60
       }
     },
-    "collage_wb7n3z": {
-      "type": "collage",
+    "rich_text_T9UGxA": {
+      "type": "rich-text",
       "blocks": {
-        "image_nyUi3B": {
-          "type": "image",
-          "disabled": true,
+        "text_nTBA6F": {
+          "type": "text",
           "settings": {
-            "image": "shopify://shop_images/Make_gifting_personal.jpg"
-          }
-        },
-        "product_4UDrpq": {
-          "type": "product",
-          "disabled": true,
-          "settings": {
-            "product": "flower-bouquet-floral-musk-scented",
-            "second_image": true
-          }
-        },
-        "collection_9WDMwh": {
-          "type": "collection",
-          "disabled": true,
-          "settings": {
-            "collection": "corporate-gifting"
+            "text": "<h3>Little things, thoughtfully made to add joy to your everyday.</h3>"
           }
         }
       },
       "block_order": [
-        "image_nyUi3B",
-        "product_4UDrpq",
-        "collection_9WDMwh"
+        "text_nTBA6F"
       ],
-      "custom_css": [
-        ".collage__item--product,.collage__item--collection {width: 250px !important;}"
-      ],
-      "name": "t:sections.collage.presets.name",
+      "name": "t:sections.rich-text.presets.name",
       "settings": {
-        "heading": "Little things, thoughtfully made to add joy to your everyday.",
-        "heading_size": "h2",
-        "desktop_layout": "left",
-        "mobile_layout": "column",
-        "card_styles": "product-card-wrapper",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
         "color_scheme": "scheme-a0065c7e-f5fa-4ef5-9e75-65c18af1c88f",
-        "padding_top": 24,
-        "padding_bottom": 0
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 40
       }
     },
     "tpt_slideshow_four_c9JG84": {
@@ -414,10 +391,10 @@
             "products_per_row_mobile": "1",
             "product_gap": 20,
             "tabs_alignment": "center",
-            "tab_bg_color": "#E9C77E",
+            "tab_bg_color": "#e9c77e",
             "tab_text_color": "#000000",
-            "tab_border_color": "#E9C77E",
-            "tab_hover_bg_color": "#F0D396",
+            "tab_border_color": "#e9c77e",
+            "tab_hover_bg_color": "#f0d396",
             "tab_hover_text_color": "#2b2623",
             "tab_hover_border_color": "#7a6f66",
             "tab_active_bg_color": "#2b2623",
@@ -426,15 +403,15 @@
             "tab_border_radius": 4,
             "card_bg_color": "#fbf8f4",
             "card_border_radius": 0,
-            "product_title_color": "#5A382B",
-            "product_price_color": "#5A382B",
+            "product_title_color": "#5a382b",
+            "product_price_color": "#5a382b",
             "button_label": "View Product",
             "button_bg_color": "#c21514",
             "button_text_color": "#fbf8f4",
-            "button_hover_bg_color": "#E9C77E",
+            "button_hover_bg_color": "#e9c77e",
             "button_hover_text_color": "#ffffff",
             "button_border_radius": 14,
-            "heading_color": "#5A382B",
+            "heading_color": "#5a382b",
             "description_color": "#7a6f66",
             "border_color": "#eae2d8"
           },
@@ -471,24 +448,24 @@
             "products_per_row_mobile": "2",
             "product_gap": 20,
             "tabs_alignment": "center",
-            "tab_bg_color": "#E9C77E",
+            "tab_bg_color": "#e9c77e",
             "tab_text_color": "#000000",
             "tab_border_color": "#e0e0e0",
             "tab_hover_bg_color": "#f5f5f5",
             "tab_hover_text_color": "#000000",
             "tab_hover_border_color": "#cccccc",
-            "tab_active_bg_color": "#F0D396",
+            "tab_active_bg_color": "#f0d396",
             "tab_active_text_color": "#ffffff",
             "tab_active_border_color": "#000000",
             "tab_border_radius": 4,
             "card_bg_color": "#ffffff",
             "card_border_radius": 8,
-            "product_title_color": "#5A382B",
-            "product_price_color": "#5A382B",
+            "product_title_color": "#5a382b",
+            "product_price_color": "#5a382b",
             "button_label": "View Product",
-            "button_bg_color": "#C21514",
+            "button_bg_color": "#c21514",
             "button_text_color": "#ffffff",
-            "button_hover_bg_color": "#E9C77E",
+            "button_hover_bg_color": "#e9c77e",
             "button_hover_text_color": "#ffffff",
             "button_border_radius": 4,
             "heading_color": "#000000",
@@ -775,7 +752,7 @@
     "tpt_slideshow_four_4MQdVP",
     "featured_collection_RTrnHj",
     "image_with_text_q4cywi",
-    "collage_wb7n3z",
+    "rich_text_T9UGxA",
     "tpt_slideshow_four_c9JG84",
     "rich_text_gEXETN",
     "176452200691df7107",
