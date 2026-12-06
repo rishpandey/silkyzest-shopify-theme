@@ -364,7 +364,7 @@
         "ai_gen_block_c690a8d_XQPiVf": {
           "type": "ai_gen_block_c690a8d",
           "settings": {
-            "heading": "",
+            "heading": "Explore the Artistry",
             "heading_alignment": "center",
             "heading_size": 36,
             "description": "",
@@ -397,7 +397,7 @@
             "tab_hover_bg_color": "#f0d396",
             "tab_hover_text_color": "#2b2623",
             "tab_hover_border_color": "#7a6f66",
-            "tab_active_bg_color": "#C21514",
+            "tab_active_bg_color": "#c21514",
             "tab_active_text_color": "#ffffff",
             "tab_active_border_color": "#2b2623",
             "tab_border_radius": 4,
@@ -454,7 +454,7 @@
             "tab_hover_bg_color": "#f5f5f5",
             "tab_hover_text_color": "#000000",
             "tab_hover_border_color": "#cccccc",
-            "tab_active_bg_color": "#C21514",
+            "tab_active_bg_color": "#c21514",
             "tab_active_text_color": "#ffffff",
             "tab_active_border_color": "#000000",
             "tab_border_radius": 4,
