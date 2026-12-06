@@ -582,7 +582,7 @@
         "slide_Rt9Vra": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/website_page.png",
+            "image": "shopify://shop_images/website_page.webp",
             "preload_image": false,
             "info_position": "left",
             "heading": "",
