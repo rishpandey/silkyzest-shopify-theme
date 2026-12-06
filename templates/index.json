@@ -589,7 +589,7 @@
             "heading": "",
             "description": "",
             "button_label": "Shop now",
-            "button_link": "shopify://pages/custom-orders",
+            "button_link": "",
             "outline_button": false
           }
         }
