@@ -583,6 +583,7 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/website_page.webp",
+            "mobile_image": "shopify://shop_images/mobile_web_page.webp",
             "preload_image": false,
             "info_position": "left",
             "heading": "",
@@ -598,7 +599,7 @@
       ],
       "name": "Tpt - Slideshow #4",
       "settings": {
-        "item_background_color": "#ede3d6",
+        "item_background_color": "#FFEFCE",
         "background_opacity": 0,
         "desktop_image_ratio": 50,
         "mobile_image_ratio": 55,
@@ -617,7 +618,7 @@
         "padding_tablet_mobile": 0,
         "margin_desktop": 90,
         "margin_tablet_mobile": 75,
-        "background_color": "#fefcf9",
+        "background_color": "#FFEFCE",
         "background_gradient_color": "",
         "foreground_color": "#000000",
         "title_color": "#000000",
